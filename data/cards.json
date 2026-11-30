@@ -1145,5 +1145,95 @@
         "note": ""
       }
     ]
+  },
+  {
+    "id": "yes-sweetie",
+    "ja": "（呼ばれて）なに？",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Yes?",
+        "when": "呼ばれて返事をするとき",
+        "note": "What? だけだと、ぶっきらぼうに聞こえることがある"
+      },
+      {
+        "en": "What is it, sweetie?",
+        "when": "手を止めて話を聞くとき",
+        "note": "sweetie / honey は子供への愛称"
+      }
+    ]
+  },
+  {
+    "id": "oh-really",
+    "ja": "へぇ、そうなんだ",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Oh, really?",
+        "when": "驚き・興味を示すとき",
+        "note": "上がり調子で言うと「へぇ！」の感じ"
+      },
+      {
+        "en": "Oh, I see.",
+        "when": "納得して聞くとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "are-you-done",
+    "ja": "もう終わった？",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Are you done?",
+        "when": "食事・宿題・遊びなどが終わったか聞くとき",
+        "note": "いちばん定番"
+      },
+      {
+        "en": "Are you finished?",
+        "when": "同じ意味",
+        "note": "done よりやや丁寧"
+      }
+    ]
+  },
+  {
+    "id": "done-already",
+    "ja": "え？もう終わったの？",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "What? You're done already?",
+        "when": "早さに驚くとき",
+        "note": ""
+      },
+      {
+        "en": "Wow, already?",
+        "when": "短く驚くとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "so-nice-of-you",
+    "ja": "やさしいじゃん",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "That's so nice of you!",
+        "when": "やさしい行動をしたとき",
+        "note": "「〜してくれてやさしいね」"
+      },
+      {
+        "en": "You're so kind!",
+        "when": "その子の人柄をほめるとき",
+        "note": ""
+      }
+    ]
   }
 ]
