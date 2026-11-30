@@ -1,0 +1,829 @@
+[
+  {
+    "id": "dont-run",
+    "ja": "走らないで！",
+    "scene": "安全・注意",
+    "aliases": [
+      "走るな",
+      "はしらないで",
+      "歩いて"
+    ],
+    "answers": [
+      {
+        "en": "Don't run!",
+        "when": "今まさに走っている子を、とっさに止めるとき",
+        "note": "いちばん基本の言い方。Don't の t はほとんど聞こえず「ドン(ト)ラン」に近い"
+      },
+      {
+        "en": "No running!",
+        "when": "その場所のルールとして言うとき（家の中・プール・お店・病院）",
+        "note": "No running in the house! のように後ろに場所を足せる。張り紙と同じ表現なので「ここでは走っちゃダメ」という決まりの響き"
+      }
+    ],
+    "alt": [
+      {
+        "en": "Walk, please. / Walking feet!",
+        "when": "叱るより「してほしいこと」を伝えたいとき",
+        "note": "「〜しないで」ではなく「歩こうね」と肯定形で言う。Walking feet! は保育園・幼稚園の先生がよく使う言い方"
+      }
+    ]
+  },
+  {
+    "id": "here-we-are",
+    "ja": "（目的地に着いて）ここだよ",
+    "scene": "おでかけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Here we are!",
+        "when": "目的地に着いた瞬間に",
+        "note": "「さあ着いたよ」の決まり文句"
+      },
+      {
+        "en": "We're here!",
+        "when": "「着いたよ」と知らせるとき",
+        "note": "車や電車で寝ていた子を起こすときにも"
+      }
+    ]
+  },
+  {
+    "id": "try-a-bite",
+    "ja": "一口・ちょっと食べてごらん",
+    "scene": "食事",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Just try one bite.",
+        "when": "食べたことのない物・苦手な物をすすめるとき",
+        "note": "Just を付けると「一口だけでいいから」のやわらかさ"
+      },
+      {
+        "en": "Try a little bit.",
+        "when": "量を少しだけすすめるとき",
+        "note": "Have a little taste. でも同じ意味"
+      }
+    ]
+  },
+  {
+    "id": "five-more-minutes",
+    "ja": "あと5分ね",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Five more minutes.",
+        "when": "「あと5分だけいいよ」と延長を認めるとき",
+        "note": "子供が Five more minutes! とねだるときにも使う"
+      },
+      {
+        "en": "Five minutes left.",
+        "when": "「残りあと5分だよ」と終わりを予告するとき",
+        "note": "You have five minutes left. とも言う"
+      }
+    ]
+  },
+  {
+    "id": "look-at-that",
+    "ja": "あれ見て！",
+    "scene": "おでかけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Look at that!",
+        "when": "目の前のものに注意を向けるとき",
+        "note": "いちばん定番"
+      },
+      {
+        "en": "Look over there!",
+        "when": "指さして離れた所のものを見せるとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "is-it-yummy",
+    "ja": "どう？美味しい？",
+    "scene": "食事",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Is it yummy?",
+        "when": "小さい子に",
+        "note": "yummy は幼児語寄り。大人どうしなら Is it good?"
+      },
+      {
+        "en": "Do you like it?",
+        "when": "気に入ったかを聞くとき",
+        "note": "Is it good? も同じくらいよく使う"
+      }
+    ]
+  },
+  {
+    "id": "need-potty",
+    "ja": "トイレ行きたいの？",
+    "scene": "体調・トイレ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Do you need to go potty?",
+        "when": "小さい子・トイレトレーニング中に",
+        "note": "potty は幼児向けの「おまる・トイレ」"
+      },
+      {
+        "en": "Do you need to go to the bathroom?",
+        "when": "一般的な言い方",
+        "note": "アメリカは bathroom、イギリスは toilet / loo"
+      }
+    ]
+  },
+  {
+    "id": "take-a-nap",
+    "ja": "少しお昼寝しといたら？",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Why don't you take a little nap?",
+        "when": "やさしくすすめるとき",
+        "note": "Why don't you ～? ＝「～したら？」"
+      },
+      {
+        "en": "How about a little nap?",
+        "when": "軽く提案するとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "this-is-it",
+    "ja": "これがそうだよ",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "This is it!",
+        "when": "話していた物・場所がこれだと示すとき",
+        "note": ""
+      },
+      {
+        "en": "This is the one.",
+        "when": "いくつかある中で「これのこと」と示すとき",
+        "note": ""
+      }
+    ],
+    "alt": [
+      {
+        "en": "Here it is!",
+        "when": "探していた物を見つけて差し出すとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "watch-your-head",
+    "ja": "頭（ぶつけないよう）気をつけて！",
+    "scene": "安全・注意",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Watch your head!",
+        "when": "低い所・車に乗るときなど",
+        "note": "アメリカで一般的"
+      },
+      {
+        "en": "Mind your head!",
+        "when": "同じ場面で",
+        "note": "イギリス英語寄り"
+      }
+    ]
+  },
+  {
+    "id": "watch-your-step",
+    "ja": "足元気をつけて！",
+    "scene": "安全・注意",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Watch your step!",
+        "when": "段差・でこぼこ道で",
+        "note": "いちばん定番"
+      },
+      {
+        "en": "Careful, it's slippery!",
+        "when": "床がぬれている・凍っているとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "just-one-more",
+    "ja": "（食べていいのは）あと1個だよ",
+    "scene": "食事",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Just one more.",
+        "when": "「あと1個だけね」と許すとき",
+        "note": "Only one more, okay? と念を押すことも"
+      },
+      {
+        "en": "This is the last one.",
+        "when": "「これで最後ね」と渡すとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "thats-all-for-today",
+    "ja": "今日の分は終わり",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "That's all for today.",
+        "when": "おやつ・テレビ・遊びを終わりにするとき",
+        "note": ""
+      },
+      {
+        "en": "No more for today.",
+        "when": "「今日はもうおしまい」ときっぱり",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "are-you-sleepy",
+    "ja": "眠いの？",
+    "scene": "体調・トイレ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Are you sleepy?",
+        "when": "眠そうなとき（目をこする等）",
+        "note": ""
+      },
+      {
+        "en": "Are you tired?",
+        "when": "疲れてぐずっているとき",
+        "note": "tired は「疲れた・眠い」の両方を含む"
+      }
+    ]
+  },
+  {
+    "id": "come-here",
+    "ja": "こっちおいで！",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Come here!",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "Come over here!",
+        "when": "少し離れた所にいる子を呼ぶとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "go-back",
+    "ja": "あっちに戻って！",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Go back over there.",
+        "when": "元いた場所に戻らせるとき",
+        "note": ""
+      },
+      {
+        "en": "Go back to your seat.",
+        "when": "席に戻らせるとき",
+        "note": "seat を spot（自分の場所）や room にも変えられる"
+      }
+    ]
+  },
+  {
+    "id": "sit-nicely",
+    "ja": "きちんと座って！",
+    "scene": "食事",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Sit nicely, please.",
+        "when": "ちゃんと座ってほしいとき（行儀）",
+        "note": ""
+      },
+      {
+        "en": "Sit up straight.",
+        "when": "姿勢を正してほしいとき",
+        "note": ""
+      }
+    ],
+    "alt": [
+      {
+        "en": "Sit on your bottom!",
+        "when": "椅子の上で立ったり膝立ちしたりする小さい子に",
+        "note": "「おしりをつけて座って」。保育園でよく聞く言い方"
+      }
+    ]
+  },
+  {
+    "id": "you-can-do-it",
+    "ja": "頑張れ！",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "You can do it!",
+        "when": "これから挑戦する・苦戦しているとき",
+        "note": "いちばん定番の応援"
+      },
+      {
+        "en": "Keep going!",
+        "when": "やっている途中で「その調子、続けて」",
+        "note": ""
+      }
+    ],
+    "alt": [
+      {
+        "en": "Good luck!",
+        "when": "試合・発表の前に送り出すとき",
+        "note": "やっている最中には使わない"
+      }
+    ]
+  },
+  {
+    "id": "what-to-eat",
+    "ja": "何食べたい？",
+    "scene": "食事",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "What do you want to eat?",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "What do you feel like eating?",
+        "when": "「今の気分で何がいい？」",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "bath-time",
+    "ja": "お風呂入るよ",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "It's bath time!",
+        "when": "「お風呂の時間だよ」",
+        "note": ""
+      },
+      {
+        "en": "Time for your bath!",
+        "when": "同じ意味",
+        "note": "Let's take a bath. は「一緒に入ろう」の響き"
+      }
+    ]
+  },
+  {
+    "id": "take-your-time",
+    "ja": "ゆっくりでいいよ",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Take your time.",
+        "when": "いちばん定番",
+        "note": ""
+      },
+      {
+        "en": "No rush.",
+        "when": "「急がなくていいよ」と軽く",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "we-will-be-late",
+    "ja": "早くしないと遅れるよ",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Hurry up, or we'll be late!",
+        "when": "急かすとき",
+        "note": "～, or … ＝「～しないと…」"
+      },
+      {
+        "en": "We're going to be late!",
+        "when": "「遅れちゃう！」と状況を伝えるとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "no-time-to-play",
+    "ja": "早くしないと、遊ぶ時間なくなるよ",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Hurry up, or you won't have time to play.",
+        "when": "急かすとき",
+        "note": ""
+      },
+      {
+        "en": "The faster you finish, the more time you'll have to play!",
+        "when": "前向きに「早く終われば遊べるよ」と言うとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "pee-or-poop",
+    "ja": "うんち？おしっこ？",
+    "scene": "体調・トイレ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Pee or poop?",
+        "when": "いちばん普通の言い方",
+        "note": ""
+      },
+      {
+        "en": "Number one or number two?",
+        "when": "遠回しに言うとき",
+        "note": "number one ＝おしっこ、number two ＝うんち。人前でも言いやすい"
+      }
+    ]
+  },
+  {
+    "id": "stop-it",
+    "ja": "それ止めて",
+    "scene": "安全・注意",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Stop it!",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "Please stop that.",
+        "when": "落ち着いて注意するとき",
+        "note": ""
+      }
+    ],
+    "alt": [
+      {
+        "en": "Cut it out!",
+        "when": "何度言ってもやめないとき",
+        "note": "強め。兄弟げんかなどにも"
+      }
+    ]
+  },
+  {
+    "id": "what-to-play",
+    "ja": "何して遊びたい？",
+    "scene": "遊び",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "What do you want to play?",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "What should we play?",
+        "when": "「一緒に何しようか？」",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "later",
+    "ja": "それは後でね",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Later, okay?",
+        "when": "短く",
+        "note": ""
+      },
+      {
+        "en": "We'll do that later.",
+        "when": "「後でやろうね」と約束するとき",
+        "note": ""
+      }
+    ],
+    "alt": [
+      {
+        "en": "Maybe later.",
+        "when": "やんわり断るとき",
+        "note": "実際にはやらないこともある言い方"
+      }
+    ]
+  },
+  {
+    "id": "which-store",
+    "ja": "どのお店がいい？",
+    "scene": "おでかけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Which store do you want to go to?",
+        "when": "買い物のお店",
+        "note": ""
+      },
+      {
+        "en": "Where do you want to eat?",
+        "when": "食べるお店",
+        "note": "restaurant と言わず where で聞くのが自然"
+      }
+    ]
+  },
+  {
+    "id": "ghost-coming",
+    "ja": "おばけが来るかもよ",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "A ghost might come!",
+        "when": "日本と同じ感覚で",
+        "note": "そのままで通じる"
+      },
+      {
+        "en": "The boogeyman's gonna get you!",
+        "when": "英語圏の定番の脅し文句",
+        "note": "boogeyman は悪い子をさらうおばけ"
+      }
+    ]
+  },
+  {
+    "id": "are-you-full",
+    "ja": "お腹いっぱい？",
+    "scene": "食事",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Are you full?",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "Have you had enough?",
+        "when": "「もう十分食べた？」",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "tummy-hurt",
+    "ja": "お腹いたいの？",
+    "scene": "体調・トイレ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Does your tummy hurt?",
+        "when": "いちばん基本",
+        "note": "tummy は子供向けの「おなか」"
+      },
+      {
+        "en": "Do you have a tummy ache?",
+        "when": "同じ意味",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "does-it-hurt",
+    "ja": "どこか痛い？",
+    "scene": "体調・トイレ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Does it hurt anywhere?",
+        "when": "痛いところがないか聞くとき",
+        "note": ""
+      },
+      {
+        "en": "Where does it hurt?",
+        "when": "痛がっている子に場所を聞くとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "youll-fall",
+    "ja": "こけちゃうよ！",
+    "scene": "安全・注意",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "You're going to fall!",
+        "when": "危ない動きをしているとき",
+        "note": "会話では You're gonna fall!"
+      },
+      {
+        "en": "Careful, you'll trip!",
+        "when": "つまずきそうなとき",
+        "note": "trip ＝つまずく"
+      }
+    ]
+  },
+  {
+    "id": "did-you-hurt",
+    "ja": "どこかぶつけたの？",
+    "scene": "体調・トイレ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Did you hurt yourself?",
+        "when": "転んだ・ぶつかった子に",
+        "note": "いちばん自然"
+      },
+      {
+        "en": "Did you bump your head?",
+        "when": "ぶつけた部位を入れて聞くとき",
+        "note": "head を knee（膝）などに変える"
+      }
+    ]
+  },
+  {
+    "id": "know-what-this-is",
+    "ja": "これ、何だか知ってる？",
+    "scene": "遊び",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Do you know what this is?",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "Guess what this is!",
+        "when": "クイズっぽく当てさせるとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "whats-that",
+    "ja": "あれ何？",
+    "scene": "おでかけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "What's that?",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "What's that over there?",
+        "when": "離れた所のものを指して",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "you-did-it",
+    "ja": "やったね～",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "You did it!",
+        "when": "できたことを一緒に喜ぶとき",
+        "note": ""
+      },
+      {
+        "en": "Yay!",
+        "when": "短く喜ぶとき",
+        "note": "Woo-hoo! / High five! もよく一緒に使う"
+      }
+    ]
+  },
+  {
+    "id": "good-job",
+    "ja": "頑張ったね",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Good job!",
+        "when": "いちばん定番のほめ言葉",
+        "note": ""
+      },
+      {
+        "en": "You worked so hard!",
+        "when": "結果より頑張りをほめるとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "thats-great",
+    "ja": "良かったね",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "That's great!",
+        "when": "うれしい出来事に",
+        "note": ""
+      },
+      {
+        "en": "I'm so happy for you!",
+        "when": "心から「良かったね」と伝えるとき",
+        "note": "Good for you! も使うが、言い方次第で皮肉に聞こえることがある"
+      }
+    ]
+  },
+  {
+    "id": "poor-thing",
+    "ja": "かわいそうだね",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Poor thing.",
+        "when": "人・動物について",
+        "note": "「かわいそうに」"
+      },
+      {
+        "en": "Aww, that's too bad.",
+        "when": "出来事・状況について",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "you-look-sad",
+    "ja": "悲しそうだね",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "You look sad.",
+        "when": "目の前の子に",
+        "note": ""
+      },
+      {
+        "en": "Are you feeling sad?",
+        "when": "やさしく気持ちを聞くとき",
+        "note": ""
+      }
+    ],
+    "alt": [
+      {
+        "en": "He looks sad. / She looks sad.",
+        "when": "絵本の登場人物やほかの子について",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "having-fun",
+    "ja": "楽しい？",
+    "scene": "遊び",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Are you having fun?",
+        "when": "遊んでいる最中に",
+        "note": "いちばん定番"
+      },
+      {
+        "en": "Is it fun?",
+        "when": "その遊び・物について",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "looks-fun",
+    "ja": "楽しそうだね",
+    "scene": "遊び",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Looks like you're having fun!",
+        "when": "楽しんでいる子を見て",
+        "note": ""
+      },
+      {
+        "en": "That looks fun!",
+        "when": "遊び・おもちゃ自体について",
+        "note": ""
+      }
+    ]
+  }
+]

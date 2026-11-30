@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>子育て英語カード</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="子育て英語">
+<meta name="theme-color" content="#2e7d5b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>子育て英語カード</h1>
+  <nav id="tabs">
+    <button data-tab="study" class="on">学習</button>
+    <button data-tab="list">一覧</button>
+    <button data-tab="settings">設定</button>
+  </nav>
+</header>
+
+<main>
+  <section id="study">
+    <div class="filters"><div class="chips" id="cats"></div></div>
+    <div id="counts"></div>
+    <div id="stage"></div>
+  </section>
+
+  <section id="list" hidden>
+    <input id="q" type="search" placeholder="日本語・英語で検索（例: 走 / run）" autocomplete="off">
+    <div id="rows"></div>
+  </section>
+
+  <section id="settings" hidden>
+    <div class="panel">
+      <label class="setrow">1日に新しく出す枚数
+        <select id="newPerDay">
+          <option>3</option><option selected>5</option><option>10</option><option>20</option>
+        </select>
+      </label>
+      <div id="progress"></div>
+      <button id="resetAll" class="danger" type="button">学習記録を消して最初から</button>
+    </div>
+    <div class="panel legend">
+      <p><b>答え方</b>: 日本語を見て、英語で声に出して言ってから「答えを見る」。自分で採点します。</p>
+      <p><b>忘れた</b> → 数枚あとにもう一度。<b>あやふや</b> → 明日。<b>覚えた</b> → 3日後、次は約1週間後…と間隔が延びます。</p>
+      <p>答えは<b>ネイティブがよく使う順</b>に最大2つ。<span class="badge alt">場面が違うとき</span> は使う状況が異なる言い方です。🔊 で端末の読み上げ音声が流れます（声は端末により異なります）。</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>子供に向けて使う英語フレーズの暗記カード。学習記録はこの端末の中だけに保存され、送信されません。</p>
+  <p id="ver"></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
