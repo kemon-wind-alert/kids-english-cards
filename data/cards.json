@@ -825,5 +825,325 @@
         "note": ""
       }
     ]
+  },
+  {
+    "id": "get-in-the-car",
+    "ja": "さぁ、車に乗ろう",
+    "scene": "おでかけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Let's get in the car!",
+        "when": "「さあ乗ろう」と誘うとき",
+        "note": ""
+      },
+      {
+        "en": "Time to get in the car.",
+        "when": "出発の時間を伝えるとき",
+        "note": ""
+      }
+    ],
+    "alt": [
+      {
+        "en": "Buckle up!",
+        "when": "乗ったあと、シートベルトを締めさせるとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "go-upstairs",
+    "ja": "さぁ、2階に行くよ",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Let's go upstairs!",
+        "when": "一緒に上がるとき",
+        "note": "upstairs で「2階へ」。the は付けない"
+      },
+      {
+        "en": "Time to go upstairs.",
+        "when": "寝る前などの区切りに",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "bedtime",
+    "ja": "寝る時間だよ",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "It's bedtime!",
+        "when": "いちばん定番",
+        "note": ""
+      },
+      {
+        "en": "Time for bed.",
+        "when": "同じ意味",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "clean-up",
+    "ja": "お片付けして",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Time to clean up!",
+        "when": "片付けの時間を知らせるとき",
+        "note": "Clean-up time! とも"
+      },
+      {
+        "en": "Put your toys away, please.",
+        "when": "おもちゃをしまわせるとき",
+        "note": "put away ＝しまう"
+      }
+    ]
+  },
+  {
+    "id": "potty-ok",
+    "ja": "トイレ大丈夫？",
+    "scene": "体調・トイレ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Do you need to go potty first?",
+        "when": "出かける前・寝る前の確認",
+        "note": "first ＝「（出る）前に」"
+      },
+      {
+        "en": "Are you sure you don't need to go?",
+        "when": "「本当に行かなくていい？」と念押し",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "thats-awesome",
+    "ja": "すごいじゃん",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "That's awesome!",
+        "when": "できたこと・作ったものに",
+        "note": "Awesome! だけでも"
+      },
+      {
+        "en": "Wow, look at you!",
+        "when": "子供自身がやってのけたとき",
+        "note": "「見てごらん、すごいね」の響き"
+      }
+    ]
+  },
+  {
+    "id": "inside-voice",
+    "ja": "大きな声出さないで",
+    "scene": "安全・注意",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Inside voice, please.",
+        "when": "室内で騒ぐとき",
+        "note": "「室内の声で」。保育園・幼稚園の定番"
+      },
+      {
+        "en": "Not so loud, please.",
+        "when": "声を少し小さくしてほしいとき",
+        "note": ""
+      }
+    ],
+    "alt": [
+      {
+        "en": "Don't shout!",
+        "when": "叫んでいるのを強く止めるとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "wake-the-baby",
+    "ja": "静かにしないと赤ちゃん起きちゃうよ",
+    "scene": "安全・注意",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Shh, you'll wake the baby!",
+        "when": "とっさに",
+        "note": "Shh ＝「シーッ」"
+      },
+      {
+        "en": "Be quiet, or you'll wake up the baby.",
+        "when": "きちんと理由を伝えるとき",
+        "note": "～, or … ＝「～しないと…」"
+      }
+    ]
+  },
+  {
+    "id": "what-did-you-do",
+    "ja": "今日は何したの？",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "What did you do today?",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "How was your day?",
+        "when": "「今日どうだった？」とざっくり",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "was-it-yummy",
+    "ja": "美味しかった？",
+    "scene": "食事",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Was it yummy?",
+        "when": "小さい子に",
+        "note": "大人どうしなら Was it good?"
+      },
+      {
+        "en": "Did you like it?",
+        "when": "気に入ったかを聞くとき",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "lights-off",
+    "ja": "電気消すよ？",
+    "scene": "生活・時間",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "I'm going to turn off the light, okay?",
+        "when": "「消すよ、いい？」と一声かけるとき",
+        "note": "会話では I'm gonna ～"
+      },
+      {
+        "en": "Lights out!",
+        "when": "寝る時間に「消灯！」",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "who-did-you-play-with",
+    "ja": "今日は誰と遊んだの？",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Who did you play with today?",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "Who did you play with at school?",
+        "when": "場所を入れて聞くとき",
+        "note": "保育園なら at daycare、幼稚園なら at preschool"
+      }
+    ]
+  },
+  {
+    "id": "this-is-good",
+    "ja": "コレ美味しいよね",
+    "scene": "食事",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "This is so good, isn't it?",
+        "when": "一緒に食べながら同意を求めるとき",
+        "note": ""
+      },
+      {
+        "en": "Yummy, right?",
+        "when": "短く",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "which-one",
+    "ja": "どれにする？",
+    "scene": "声かけ",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "Which one do you want?",
+        "when": "いちばん基本",
+        "note": ""
+      },
+      {
+        "en": "Which one are you gonna pick?",
+        "when": "いくつかの中から選ばせるとき",
+        "note": "pick ＝選ぶ"
+      }
+    ]
+  },
+  {
+    "id": "no-you-cant",
+    "ja": "それはだめだよ",
+    "scene": "安全・注意",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "No, you can't do that.",
+        "when": "その場でやめさせるとき",
+        "note": ""
+      },
+      {
+        "en": "We don't do that.",
+        "when": "「うちではそれはしない」とルールとして伝えるとき",
+        "note": "We don't hit.（叩かないよ）のように動詞を入れて使う"
+      }
+    ]
+  },
+  {
+    "id": "learned-already",
+    "ja": "もう覚えたの？！",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "You learned it already?!",
+        "when": "覚える速さに驚いてほめるとき",
+        "note": ""
+      },
+      {
+        "en": "You already know it?!",
+        "when": "「もう知ってるの？！」",
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "so-cool",
+    "ja": "かっこいいじゃん",
+    "scene": "ほめる・気持ち",
+    "aliases": [],
+    "answers": [
+      {
+        "en": "That's so cool!",
+        "when": "作ったもの・やったことに",
+        "note": ""
+      },
+      {
+        "en": "You look so cool!",
+        "when": "服・髪型など見た目に",
+        "note": ""
+      }
+    ]
   }
 ]
